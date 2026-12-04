@@ -2,7 +2,7 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank # the website title (if blank, full name will be used instead)
+title: the VCU Geometry Group # the website title (if blank, full name will be used instead)
 first_name: the VCU Geometry Group
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >

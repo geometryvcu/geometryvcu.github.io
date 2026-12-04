@@ -26,7 +26,7 @@ We organize:
 
 - an <a href='/rgmmain/'>annual international research meeting</a>
 
-- an occasional <a href='/rgd2026/'>research workshop</a>
+- an occasional <a href='/rgd2027/'>research workshop</a>
 
 - a <a href='/seminarfuture/'>research seminar</a>
 
